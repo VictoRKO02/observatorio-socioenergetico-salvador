@@ -1,0 +1,171 @@
+{
+  "bairros_elegiveis": 163,
+  "bairros_excluidos": [
+    {
+      "codigo": "2927408002",
+      "nome": "Aeroporto",
+      "populacao": NaN
+    },
+    {
+      "codigo": "2927408051",
+      "nome": "Centro Administrativo da Bahia - CAB",
+      "populacao": 173.0
+    },
+    {
+      "codigo": "2927408055",
+      "nome": "Comércio",
+      "populacao": 971.0
+    },
+    {
+      "codigo": "2927408094",
+      "nome": "Mares",
+      "populacao": 973.0
+    },
+    {
+      "codigo": "2927408124",
+      "nome": "Porto Seco Pirajá",
+      "populacao": 48.0
+    },
+    {
+      "codigo": "2927408127",
+      "nome": "Retiro",
+      "populacao": 754.0
+    },
+    {
+      "codigo": "2927408163",
+      "nome": "Ilha dos Frades / Ilha de Santo Antônio",
+      "populacao": 894.0
+    }
+  ],
+  "pop_min": 1000,
+  "setores_validos": 169,
+  "setores_sem_dados": [
+    "292740805220252",
+    "292740805220256",
+    "292740805220772"
+  ],
+  "foco_base": [
+    {
+      "codigo": "2927408018",
+      "renda": 0.9552,
+      "habitacao": 0.5258,
+      "urbano": 0.5447,
+      "ievs": 0.6752,
+      "ranking": 32,
+      "n": 163
+    },
+    {
+      "codigo": "2927408117",
+      "renda": 0.9384,
+      "habitacao": 0.3813,
+      "urbano": 0.3524,
+      "ievs": 0.5574,
+      "ranking": 97,
+      "n": 163
+    }
+  ],
+  "ranking_min_max_por_cenario": [
+    {
+      "bairro": "Beiru / Tancredo Neves",
+      "pesos": "iguais (1/3 cada)",
+      "ranking": 32,
+      "ievs": 0.6752
+    },
+    {
+      "bairro": "Pernambués",
+      "pesos": "iguais (1/3 cada)",
+      "ranking": 97,
+      "ievs": 0.5574
+    },
+    {
+      "bairro": "Beiru / Tancredo Neves",
+      "pesos": "renda 50%",
+      "ranking": 36,
+      "ievs": 0.7452
+    },
+    {
+      "bairro": "Pernambués",
+      "pesos": "renda 50%",
+      "ranking": 97,
+      "ievs": 0.6526
+    },
+    {
+      "bairro": "Beiru / Tancredo Neves",
+      "pesos": "habitação 50%",
+      "ranking": 38,
+      "ievs": 0.6379
+    },
+    {
+      "bairro": "Pernambués",
+      "pesos": "habitação 50%",
+      "ranking": 94,
+      "ievs": 0.5133
+    },
+    {
+      "bairro": "Beiru / Tancredo Neves",
+      "pesos": "entorno 50%",
+      "ranking": 31,
+      "ievs": 0.6426
+    },
+    {
+      "bairro": "Pernambués",
+      "pesos": "entorno 50%",
+      "ranking": 98,
+      "ievs": 0.5061
+    }
+  ],
+  "faixa_ranking_foco": {
+    "Beiru / Tancredo Neves": [
+      31,
+      68
+    ],
+    "Pernambués": [
+      94,
+      102
+    ]
+  },
+  "spearman_vs_base_bairros": {
+    "min-max | iguais (1/3 cada)": 1.0,
+    "min-max | renda 50%": 0.995,
+    "min-max | habitação 50%": 0.979,
+    "min-max | entorno 50%": 0.958,
+    "percentil | iguais (1/3 cada)": 0.939,
+    "percentil | renda 50%": 0.91,
+    "percentil | habitação 50%": 0.93,
+    "percentil | entorno 50%": 0.939,
+    "z-score | iguais (1/3 cada)": 0.992,
+    "z-score | renda 50%": 0.987,
+    "z-score | habitação 50%": 0.975,
+    "z-score | entorno 50%": 0.946
+  },
+  "spearman_vs_base_setores": {
+    "min-max | iguais (1/3 cada)": 1.0,
+    "min-max | renda 50%": 0.993,
+    "min-max | habitação 50%": 0.979,
+    "min-max | entorno 50%": 0.984,
+    "percentil | iguais (1/3 cada)": 0.899,
+    "percentil | renda 50%": 0.805,
+    "percentil | habitação 50%": 0.899,
+    "percentil | entorno 50%": 0.929,
+    "z-score | iguais (1/3 cada)": 0.967,
+    "z-score | renda 50%": 0.972,
+    "z-score | habitação 50%": 0.919,
+    "z-score | entorno 50%": 0.961
+  },
+  "mediana_setores_por_bairro": [
+    {
+      "CD_BAIRRO": "2927408018",
+      "renda": 0.961,
+      "habitacao": 0.611,
+      "urbano": 0.333,
+      "ievs": 0.635
+    },
+    {
+      "CD_BAIRRO": "2927408117",
+      "renda": 0.931,
+      "habitacao": 0.5,
+      "urbano": 0.262,
+      "ievs": 0.569
+    }
+  ]
+}
