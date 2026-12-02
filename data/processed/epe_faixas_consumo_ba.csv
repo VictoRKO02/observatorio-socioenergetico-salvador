@@ -1,0 +1,14 @@
+subclasse,faixa,consumidores,ano
+Baixa Renda,0-30 kWh,378942.0,2025
+Baixa Renda,101-200 kWh,742798.0,2025
+Baixa Renda,31-100 kWh,709141.0,2025
+Baixa Renda,> 200 kWh,219163.0,2025
+Convencional (Excepto Baixa Renda),0-30 kWh,1051639.0,2025
+Convencional (Excepto Baixa Renda),101-200 kWh,1143612.0,2025
+Convencional (Excepto Baixa Renda),201-300 kWh,349545.0,2025
+Convencional (Excepto Baixa Renda),301-400 kWh,120956.0,2025
+Convencional (Excepto Baixa Renda),31-100 kWh,1393781.0,2025
+Convencional (Excepto Baixa Renda),401-500 kWh,52393.0,2025
+Convencional (Excepto Baixa Renda),501-1000 kWh,61101.0,2025
+Convencional (Excepto Baixa Renda),> 1000 kWh,16261.0,2025
+Convencional (Excepto Baixa Renda),Alta Tensão,11.0,2025
