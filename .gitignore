@@ -1,0 +1,25 @@
+# Segredos (a chave service_role do Supabase fica SOMENTE em etl/.env)
+.env
+.env.*
+!.env.example
+*.local
+
+# Dados brutos baixados (reproduzíveis via etl/01_download.py)
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Vite
+node_modules/
+dist/
+.vercel
+
+# Diversos
+.DS_Store
+Thumbs.db
+PROMPT.md
+.claude/
