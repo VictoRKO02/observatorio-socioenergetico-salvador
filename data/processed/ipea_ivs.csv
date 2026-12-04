@@ -1,1 +1,69 @@
 territorio_nome,codigo,tipo,ano,indicador,valor
+Salvador,2927408,municipio,2000,ivs_infraestrutura,0.456
+Salvador,2927408,municipio,2000,ivs_capital_humano,0.439
+Salvador,2927408,municipio,2000,ivs_renda_trabalho,0.451
+Salvador,2927408,municipio,2000,ivs,0.449
+Salvador,2927408,municipio,2010,ivs_infraestrutura,0.426
+Salvador,2927408,municipio,2010,ivs_capital_humano,0.3
+Salvador,2927408,municipio,2010,ivs_renda_trabalho,0.324
+Salvador,2927408,municipio,2010,ivs,0.35
+Arenoso / Beiru-Tancredo Neves / Engomadeira,1292740800012,udh,2000,ivs_infraestrutura,0.453
+Arenoso / Beiru-Tancredo Neves / Engomadeira,1292740800012,udh,2000,ivs_capital_humano,0.592
+Arenoso / Beiru-Tancredo Neves / Engomadeira,1292740800012,udh,2000,ivs_renda_trabalho,0.534
+Arenoso / Beiru-Tancredo Neves / Engomadeira,1292740800012,udh,2000,ivs,0.526
+Arenoso / Beiru-Tancredo Neves / Engomadeira,1292740800012,udh,2010,ivs_infraestrutura,0.438
+Arenoso / Beiru-Tancredo Neves / Engomadeira,1292740800012,udh,2010,ivs_capital_humano,0.458
+Arenoso / Beiru-Tancredo Neves / Engomadeira,1292740800012,udh,2010,ivs_renda_trabalho,0.42
+Arenoso / Beiru-Tancredo Neves / Engomadeira,1292740800012,udh,2010,ivs,0.439
+Beiru-Tancredo Neves : Condominio Arvoredo 1,1292740800024,udh,2000,ivs_infraestrutura,0.313
+Beiru-Tancredo Neves : Condominio Arvoredo 1,1292740800024,udh,2000,ivs_capital_humano,0.26
+Beiru-Tancredo Neves : Condominio Arvoredo 1,1292740800024,udh,2000,ivs_renda_trabalho,0.265
+Beiru-Tancredo Neves : Condominio Arvoredo 1,1292740800024,udh,2000,ivs,0.279
+Beiru-Tancredo Neves : Condominio Arvoredo 1,1292740800024,udh,2010,ivs_infraestrutura,0.327
+Beiru-Tancredo Neves : Condominio Arvoredo 1,1292740800024,udh,2010,ivs_capital_humano,0.162
+Beiru-Tancredo Neves : Condominio Arvoredo 1,1292740800024,udh,2010,ivs_renda_trabalho,0.203
+Beiru-Tancredo Neves : Condominio Arvoredo 1,1292740800024,udh,2010,ivs,0.231
+Beiru-Tancredo Neves : Condominio Arvoredo 2,1292740800025,udh,2000,ivs_infraestrutura,0.384
+Beiru-Tancredo Neves : Condominio Arvoredo 2,1292740800025,udh,2000,ivs_capital_humano,0.358
+Beiru-Tancredo Neves : Condominio Arvoredo 2,1292740800025,udh,2000,ivs_renda_trabalho,0.338
+Beiru-Tancredo Neves : Condominio Arvoredo 2,1292740800025,udh,2000,ivs,0.36
+Beiru-Tancredo Neves : Condominio Arvoredo 2,1292740800025,udh,2010,ivs_infraestrutura,0.374
+Beiru-Tancredo Neves : Condominio Arvoredo 2,1292740800025,udh,2010,ivs_capital_humano,0.143
+Beiru-Tancredo Neves : Condominio Arvoredo 2,1292740800025,udh,2010,ivs_renda_trabalho,0.185
+Beiru-Tancredo Neves : Condominio Arvoredo 2,1292740800025,udh,2010,ivs,0.234
+Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi,1292740800159,udh,2000,ivs_infraestrutura,0.128
+Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi,1292740800159,udh,2000,ivs_capital_humano,0.228
+Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi,1292740800159,udh,2000,ivs_renda_trabalho,0.222
+Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi,1292740800159,udh,2000,ivs,0.193
+Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi,1292740800159,udh,2010,ivs_infraestrutura,0.134
+Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi,1292740800159,udh,2010,ivs_capital_humano,0.203
+Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi,1292740800159,udh,2010,ivs_renda_trabalho,0.113
+Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi,1292740800159,udh,2010,ivs,0.15
+Pernambués : 1ª Cipm,1292740800160,udh,2000,ivs_infraestrutura,0.412
+Pernambués : 1ª Cipm,1292740800160,udh,2000,ivs_capital_humano,0.35
+Pernambués : 1ª Cipm,1292740800160,udh,2000,ivs_renda_trabalho,0.338
+Pernambués : 1ª Cipm,1292740800160,udh,2000,ivs,0.367
+Pernambués : 1ª Cipm,1292740800160,udh,2010,ivs_infraestrutura,0.405
+Pernambués : 1ª Cipm,1292740800160,udh,2010,ivs_capital_humano,0.19
+Pernambués : 1ª Cipm,1292740800160,udh,2010,ivs_renda_trabalho,0.178
+Pernambués : 1ª Cipm,1292740800160,udh,2010,ivs,0.258
+Pernambués : Baixa do Manu / Alto da Ventosa,1292740800161,udh,2000,ivs_infraestrutura,0.392
+Pernambués : Baixa do Manu / Alto da Ventosa,1292740800161,udh,2000,ivs_capital_humano,0.522
+Pernambués : Baixa do Manu / Alto da Ventosa,1292740800161,udh,2000,ivs_renda_trabalho,0.47
+Pernambués : Baixa do Manu / Alto da Ventosa,1292740800161,udh,2000,ivs,0.461
+Pernambués : Baixa do Manu / Alto da Ventosa,1292740800161,udh,2010,ivs_infraestrutura,0.356
+Pernambués : Baixa do Manu / Alto da Ventosa,1292740800161,udh,2010,ivs_capital_humano,0.413
+Pernambués : Baixa do Manu / Alto da Ventosa,1292740800161,udh,2010,ivs_renda_trabalho,0.334
+Pernambués : Baixa do Manu / Alto da Ventosa,1292740800161,udh,2010,ivs,0.368
+Pernambués : Horto Bela Vista,1292740800158,udh,2000,ivs_infraestrutura,0.409
+Pernambués : Horto Bela Vista,1292740800158,udh,2000,ivs_capital_humano,0.211
+Pernambués : Horto Bela Vista,1292740800158,udh,2000,ivs_renda_trabalho,0.225
+Pernambués : Horto Bela Vista,1292740800158,udh,2000,ivs,0.282
+Pernambués : Horto Bela Vista,1292740800158,udh,2010,ivs_infraestrutura,0.4
+Pernambués : Horto Bela Vista,1292740800158,udh,2010,ivs_capital_humano,0.148
+Pernambués : Horto Bela Vista,1292740800158,udh,2010,ivs_renda_trabalho,0.133
+Pernambués : Horto Bela Vista,1292740800158,udh,2010,ivs,0.227
+Pernambués / Resgate : Centro Social Urbano de Pernambués,1292740800254,udh,2010,ivs_infraestrutura,0.281
+Pernambués / Resgate : Centro Social Urbano de Pernambués,1292740800254,udh,2010,ivs_capital_humano,0.212
+Pernambués / Resgate : Centro Social Urbano de Pernambués,1292740800254,udh,2010,ivs_renda_trabalho,0.263
+Pernambués / Resgate : Centro Social Urbano de Pernambués,1292740800254,udh,2010,ivs,0.252

@@ -1,4 +1,20 @@
 {
-  "arquivos": [],
-  "status": "ausente"
+  "arquivos": [
+    "ivs_salvador_municipio_udh.csv"
+  ],
+  "status": "ok",
+  "linhas_lidas": 1912,
+  "linhas_foco": 68,
+  "territorios_foco": [
+    "Arenoso / Beiru-Tancredo Neves / Engomadeira",
+    "Beiru-Tancredo Neves : Condominio Arvoredo 1",
+    "Beiru-Tancredo Neves : Condominio Arvoredo 2",
+    "Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi",
+    "Pernambués / Resgate : Centro Social Urbano de Pernambués",
+    "Pernambués : 1ª Cipm",
+    "Pernambués : Baixa do Manu / Alto da Ventosa",
+    "Pernambués : Horto Bela Vista",
+    "Salvador"
+  ],
+  "fora_do_intervalo_0_1": 0
 }

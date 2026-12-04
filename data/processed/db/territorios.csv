@@ -344,3 +344,11 @@ id,nome,codigo_ibge,tipo,territorio_pai_id,foco,em_fcu,area_km2
 1169,Setor 292740805220416,292740805220416,setor,224,True,False,0.0528019
 1170,Setor 292740805220522 (Pernambués),292740805220522,setor,224,True,True,0.0132402
 1171,Setor 292740805220814 (Rua Duarte Coelho),292740805220814,setor,224,True,True,0.0307364
+5000,UDH Arenoso / Beiru-Tancredo Neves / Engomadeira,1292740800012,udh,3,,,
+5001,UDH Beiru-Tancredo Neves : Condominio Arvoredo 1,1292740800024,udh,3,,,
+5002,UDH Beiru-Tancredo Neves : Condominio Arvoredo 2,1292740800025,udh,3,,,
+5003,UDH Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi,1292740800159,udh,3,,,
+5004,UDH Pernambués / Resgate : Centro Social Urbano de Pernambués,1292740800254,udh,3,,,
+5005,UDH Pernambués : 1ª Cipm,1292740800160,udh,3,,,
+5006,UDH Pernambués : Baixa do Manu / Alto da Ventosa,1292740800161,udh,3,,,
+5007,UDH Pernambués : Horto Bela Vista,1292740800158,udh,3,,,

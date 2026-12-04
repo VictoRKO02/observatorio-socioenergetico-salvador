@@ -23,9 +23,12 @@ Pernambués: `CD_BAIRRO = 2927408117`, 100 setores, população de 52.564. A som
   Também há séries PNAD por UF/RM, que não se aplicam a bairros.
 - **Escala adotada:** UDH (as que contêm Beiru/Tancredo Neves e Pernambués) e o município de Salvador, ambas do Censo 2010.
   Cada UDH entra no banco como território do tipo `udh`, nunca como `bairro`.
-- **Acesso:** a plataforma `https://ivs.ipea.gov.br/` é uma aplicação web sem link direto de arquivo. A exportação é manual:
-  *Consulta → Tabela → Índices: IVS, IVS Infraestrutura Urbana, IVS Capital Humano, IVS Renda e Trabalho → Territorialidade: UDH (filtrar Salvador) e Município (Salvador) → Anos: 2000 e 2010 → Exportar*.
-  O arquivo exportado é salvo em `data/raw/ipea/` e lido por `etl/04_ipea.py`.
+- **Acesso:** a plataforma `https://ivs.ipea.gov.br/` é uma aplicação web sem link direto de arquivo, mas a tela
+  *Consulta → Tabela* consome uma API JSON pública (`POST https://ivs.ipea.gov.br/api/api/getgrid`). O módulo `etl/ipea_api.py`
+  (chamado por `etl/01_download.py`) reproduz essa requisição: IVS + 3 subíndices, fonte Censo, anos 2000 e 2010, município de
+  Salvador e as 255 UDHs listadas por `GET /api/api/udhbymunicipio?ibge=2927408`. O resultado é salvo em
+  `data/raw/ipea/ivs_salvador_municipio_udh.csv` (registrado no manifesto com SHA-256) e lido por `etl/04_ipea.py`.
+  Alternativa manual equivalente: *Consulta → Tabela → Índices: IVS e subíndices → Territorialidades: Salvador e UDHs de Salvador → Anos: 2000 e 2010 → EXCEL*.
 
 ### 3. EPE: escala estadual
 
