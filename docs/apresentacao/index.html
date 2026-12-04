@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observatório de Vulnerabilidade Socioenergética de Salvador · Apresentação</title>
+<style>
+  :root {
+    --fundo: #f4f5f7; --cartao: #ffffff; --texto: #1c2430; --texto-2: #5b6573; --linha: #dfe3e8;
+    --azul: #0f3d75; --s1: #2a6fdb; --s2: #f26b21; --s3: #12b886; --alerta: #b54708;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #1b2330; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); }
+  .deck { height: 100%; display: grid; place-items: center; }
+  .slide {
+    display: none; width: min(96vw, calc(96vh * 16 / 9)); aspect-ratio: 16 / 9; background: var(--fundo);
+    border-radius: 10px; padding: 4.2% 5%; position: relative; overflow: hidden; font-size: clamp(11px, 1.55vw, 22px);
+  }
+  .slide.ativo { display: flex; flex-direction: column; }
+  h1 { font-size: 2.5em; margin: 0 0 .3em; color: var(--azul); line-height: 1.1; }
+  h2 { font-size: 1.75em; margin: 0 0 .7em; color: var(--azul); }
+  p, li { line-height: 1.45; }
+  ul { margin: .2em 0; padding-left: 1.2em; }
+  li { margin: .25em 0; }
+  .sub { color: var(--texto-2); font-size: 1.05em; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2em; flex: 1; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1em; }
+  .card { background: var(--cartao); border: 1px solid var(--linha); border-radius: 10px; padding: .9em 1.1em; }
+  .kpi { font-size: 2em; font-weight: 700; color: var(--azul); }
+  .kpi small { font-size: .45em; color: var(--texto-2); font-weight: 400; display: block; }
+  table { border-collapse: collapse; width: 100%; font-size: .9em; background: var(--cartao); }
+  th, td { padding: .35em .6em; border-bottom: 1px solid var(--linha); text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { color: var(--texto-2); font-weight: 600; }
+  .b { color: var(--s1); font-weight: 700; } .p { color: var(--s2); font-weight: 700; }
+  .aviso { border-left: 4px solid var(--alerta); background: #fff7ed; padding: .6em .9em; border-radius: 6px; margin-top: auto; font-size: .9em; }
+  .fluxo { display: flex; align-items: center; gap: .5em; flex-wrap: wrap; margin: .8em 0 1.2em; }
+  .fluxo span { background: var(--cartao); border: 2px solid var(--s1); border-radius: 8px; padding: .45em .8em; font-weight: 600; }
+  .fluxo b { color: var(--texto-2); }
+  .barra { height: 1.1em; border-radius: 4px; display: inline-block; vertical-align: middle; }
+  .rodape { position: absolute; bottom: 2.4%; left: 5%; right: 5%; display: flex; justify-content: space-between; color: var(--texto-2); font-size: .7em; }
+  .capa { justify-content: center; background: linear-gradient(135deg, #0f3d75, #2a6fdb); color: #fff; }
+  .capa h1 { color: #fff; font-size: 2.9em; }
+  .capa .sub { color: #dbe7ff; }
+  .capa .rodape { color: #dbe7ff; }
+  a { color: var(--s1); }
+  .capa a { color: #fff; }
+  .nav { position: fixed; bottom: 12px; right: 16px; color: #aab4c3; font-size: 13px; }
+  @media print {
+    html, body { background: #fff; }
+    .slide { display: flex !important; flex-direction: column; width: 100%; page-break-after: always; border-radius: 0; }
+    .nav { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="deck">
+
+<!-- 1 -->
+<section class="slide capa ativo">
+  <p class="sub">Projeto integrador · UC Desenvolvimento Fullstack · AV3</p>
+  <h1>Observatório de Vulnerabilidade Socioenergética de Salvador</h1>
+  <p class="sub" style="font-size:1.25em">Beiru/Tancredo Neves × Pernambués, com dados públicos do IBGE, do IPEA e da EPE</p>
+  <p style="margin-top:1.5em">Painel: <a href="https://observatorio-socioenergetico-salvad.vercel.app">observatorio-socioenergetico-salvad.vercel.app</a><br>
+     Código: <a href="https://github.com/VictoRKO02/observatorio-socioenergetico-salvador">github.com/VictoRKO02/observatorio-socioenergetico-salvador</a></p>
+  <div class="rodape"><span>Equipe de 5 integrantes</span><span>1 / 10</span></div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+  <h2>Desafio e questão norteadora</h2>
+  <p>Como integrar dados públicos do IBGE, do IPEA e da EPE em uma aplicação web capaz de <strong>caracterizar, comparar e visualizar</strong> a vulnerabilidade social e as possíveis condições de vulnerabilidade energética?</p>
+  <div class="grid3" style="margin-top:.8em">
+    <div class="card"><strong>Vulnerabilidade energética vai além da falta de luz</strong><p>Inclui restrição econômica ao uso de energia, infraestrutura inadequada e desconforto térmico.</p></div>
+    <div class="card"><strong>Cada fonte na sua escala</strong><p>Censo 2022 por bairro e setor, IVS por UDH (2010) e EPE por estado. Nada de inferência geográfica indevida.</p></div>
+    <div class="card"><strong>Análise, não só gráficos</strong><p>Todo indicador mostra fonte, ano, escala, classificação e limitações.</p></div>
+  </div>
+  <div class="aviso">Na malha do IBGE 2022, <strong>Beiru e Tancredo Neves formam um único bairro</strong>, de código 2927408018. A população dos 72 setores (38.329) confere com o agregado do bairro.</div>
+  <div class="rodape"><span>Seções 1 e 3 do enunciado</span><span>2 / 10</span></div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+  <h2>Arquitetura: o ciclo completo</h2>
+  <div class="fluxo"><span>IBGE · IPEA · EPE</span><b>→</b><span>ETL em Python</span><b>→</b><span>Supabase / PostgreSQL</span><b>→</b><span>React + Vite</span><b>→</b><span>GitHub</span><b>→</b><span>Vercel</span></div>
+  <div class="grid2">
+    <ul>
+      <li><strong>ETL</strong> (<code>etl/01…08</code>): download com SHA-256, limpeza, sigilo "X" convertido em nulo sem imputação, validação de códigos e relatório de qualidade.</li>
+      <li><strong>IPEA automatizado:</strong> o ETL repete a chamada à API pública que a tela "Consulta" da plataforma IVS usa.</li>
+      <li><strong>Banco:</strong> <code>territorios</code>, <code>fontes</code>, <code>indicadores</code>, <code>observacoes</code> e <code>analises</code>, com campos de <em>dimensão</em> e <em>classificação</em>, FKs, índices e views.</li>
+    </ul>
+    <ul>
+      <li><strong>Segurança:</strong> RLS somente leitura. O frontend usa só a anon key; a chave service_role fica apenas no <code>etl/.env</code>. A escrita com a anon key é bloqueada (HTTP 401, testado).</li>
+      <li><strong>Banco carregado:</strong> 353 territórios, 46 indicadores e 10.789 observações.</li>
+      <li><strong>Ferramentas 100% gratuitas:</strong> Supabase Free, Vercel Hobby, Leaflet com tiles do OpenStreetMap e Recharts.</li>
+    </ul>
+  </div>
+  <div class="rodape"><span>Seção 5 · Etapas 3, 4 e 7</span><span>3 / 10</span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+  <h2>Dados e rastreabilidade</h2>
+  <div class="grid3">
+    <div class="card"><div class="kpi">46<small>indicadores no catálogo (o mínimo era 12)</small></div><p>15 observados, 23 derivados (com fórmula) e 8 proxies (com justificativa)</p></div>
+    <div class="card"><div class="kpi">28<small>arquivos oficiais no manifesto</small></div><p>Cada um com URL, tamanho, SHA-256 e data de acesso</p></div>
+    <div class="card"><div class="kpi">7<small>dimensões</small></div><p>Demográfica, econômica, social, habitacional, urbana, energética e socioenergética</p></div>
+  </div>
+  <table style="margin-top:1em">
+    <tr><th>Fonte</th><th>Escala usada</th><th>Período</th><th>Uso</th></tr>
+    <tr><td>IBGE · Censo 2022 (agregados e entorno)</td><td>bairro, setor e município</td><td>2022</td><td>Eixo da comparação</td></tr>
+    <tr><td>IPEA · Atlas IVS</td><td>UDH e município</td><td>2000 e 2010</td><td>Contexto social (UDH ≠ bairro)</td></tr>
+    <tr><td>EPE · Anuário (dados abertos)</td><td>Bahia e Brasil</td><td>2011–2025</td><td>Contexto energético</td></tr>
+  </table>
+  <div class="rodape"><span>Etapa 2 · docs/catalogo_indicadores.md</span><span>4 / 10</span></div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+  <h2>Perfil demográfico e de renda</h2>
+  <table>
+    <tr><th>Censo 2022</th><th class="b">Beiru/T. Neves</th><th class="p">Pernambués</th><th>Salvador</th></tr>
+    <tr><td>População</td><td>38.329</td><td>52.564</td><td>2.417.678</td></tr>
+    <tr><td>Densidade (hab/km²)</td><td><strong>23.426</strong></td><td>16.388</td><td>3.486</td></tr>
+    <tr><td>População em Favelas e Comunidades Urbanas</td><td><strong>91,0%</strong></td><td>70,2%</td><td>42,7%</td></tr>
+    <tr><td>População preta ou parda</td><td>91,5%</td><td>86,6%</td><td>83,3%</td></tr>
+    <tr><td>Rendimento mediano do responsável</td><td>R$ 1.212 (1 SM)</td><td>R$ 1.212 (1 SM)</td><td>R$ 1.230</td></tr>
+    <tr><td>Rendimento médio do responsável</td><td>R$ 2.036</td><td>R$ 2.316</td><td>R$ 3.161</td></tr>
+  </table>
+  <ul style="margin-top:.7em">
+    <li>Nos dois bairros, metade dos responsáveis ganha até um salário mínimo. A <strong>mediana</strong> descreve melhor que a média, que é puxada por poucos valores altos.</li>
+    <li>Beiru/Tancredo Neves é homogeneamente pobre: 75% dos setores têm renda média até R$ 1.536. Pernambués é mais desigual por dentro.</li>
+  </ul>
+  <div class="rodape"><span>Perguntas 1 e 2</span><span>5 / 10</span></div>
+</section>
+
+<!-- 6 -->
+<section class="slide">
+  <h2>Habitação e infraestrutura urbana</h2>
+  <div class="grid2">
+    <div>
+      <table>
+        <tr><th>Indicador</th><th class="b">B/TN</th><th class="p">Pern.</th><th>SSA</th></tr>
+        <tr><td>Esgotamento adequado</td><td>98,3%</td><td>99,0%</td><td>95,1%</td></tr>
+        <tr><td>Lixo coletado</td><td>97,5%</td><td>95,6%</td><td>98,3%</td></tr>
+        <tr><td>Iluminação pública</td><td>96,5%</td><td>98,5%</td><td>98,2%</td></tr>
+        <tr><td>Calçada</td><td><strong>39,5%</strong></td><td><strong>38,6%</strong></td><td>56,9%</td></tr>
+        <tr><td>Face sem árvores</td><td><strong>74,4%</strong></td><td>65,1%</td><td>65,2%</td></tr>
+      </table>
+    </div>
+    <ul>
+      <li>Nas médias, os serviços básicos estão quase universalizados. <strong>A desigualdade está dentro dos bairros</strong>, entre os setores:</li>
+      <li>há setores com 26% de esgotamento adequado (B/TN), 10% de lixo coletado (Pernambués) e 0–13% de iluminação;</li>
+      <li>os maiores déficits são <strong>calçadas</strong> e <strong>arborização</strong>. A falta de árvores eleva o risco térmico;</li>
+      <li>moradia adensada e autoconstruída: só 9,5% de apartamentos em B/TN, contra 28% em Salvador.</li>
+    </ul>
+  </div>
+  <div class="aviso">Iluminação pública <strong>não mede</strong> a continuidade nem a qualidade do fornecimento de energia nos domicílios.</div>
+  <div class="rodape"><span>Perguntas 3 e 4 · telas Comparativo e Mapa</span><span>6 / 10</span></div>
+</section>
+
+<!-- 7 -->
+<section class="slide">
+  <h2>Contexto energético: Bahia (EPE)</h2>
+  <div class="grid3">
+    <div class="card"><div class="kpi">109<small>kWh/mês: consumo médio residencial na BA em 2025</small></div><p>Cerca de 60% da média do Brasil (179)</p></div>
+    <div class="card"><div class="kpi">32,9%<small>dos consumidores residenciais na subclasse baixa renda (2025)</small></div><p>No Brasil, 21,1%</p></div>
+    <div class="card"><div class="kpi">56,6%<small>consomem até 100 kWh/mês</small></div><p>Consumo baixo é a regra no estado</p></div>
+  </div>
+  <ul style="margin-top:.8em">
+    <li>Consumo residencial na BA: 5.367 GWh em 2011 e 8.049 GWh em 2025. Consumidores: de 4,5 milhões para 6,2 milhões.</li>
+    <li>O salto da baixa renda em 2020–2021 coincide com a inclusão automática do CadÚnico na Tarifa Social. É efeito de cadastro, não necessariamente de pobreza.</li>
+  </ul>
+  <div class="aviso">Dado <strong>estadual</strong>: nunca é atribuído aos bairros (o ETL falha se isso acontecer). Que boa parte dos domicílios dos bairros esteja em baixo consumo ou na Tarifa Social é uma <em>hipótese</em> a verificar.</div>
+  <div class="rodape"><span>Pergunta 6 · tela Análise energética</span><span>7 / 10</span></div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+  <h2>IEVS exploratório: <span style="color:var(--alerta)">não é índice oficial</span></h2>
+  <div class="grid2">
+    <div>
+      <p><strong>Renda</strong> (rendimento médio e mediano, invertidos) + <strong>Habitação</strong> (moradores por domicílio, falta de esgoto adequado, FCU) + <strong>Entorno</strong> (sem árvores, sem pavimento, sem iluminação).</p>
+      <p>Winsorização p5–p95 e min-max de 0 a 1 entre 163 bairros. Pesos iguais de 1/3.</p>
+      <table>
+        <tr><th></th><th>IEVS</th><th>Posição</th></tr>
+        <tr><td class="b">Beiru/T. Neves</td><td>0,68</td><td>32º de 163</td></tr>
+        <tr><td class="p">Pernambués</td><td>0,56</td><td>97º de 163</td></tr>
+      </table>
+    </div>
+    <div>
+      <p><strong>Sensibilidade:</strong> 12 cenários, combinando 3 normalizações com 4 esquemas de pesos.</p>
+      <p><span class="barra" style="width:calc(0.91 * 12em);background:var(--s3)"></span> ρ de Spearman ≥ 0,91 em todos os cenários</p>
+      <p>Beiru/T. Neves fica entre o 31º e o 68º lugar; Pernambués, entre o 94º e o 102º. <strong>A ordem entre os dois se mantém nos 12 cenários.</strong></p>
+      <p>Por setor: 14 dos 20 setores mais vulneráveis estão em Beiru/T. Neves.</p>
+    </div>
+  </div>
+  <div class="aviso">Ferramenta de priorização relativa. <strong>Não é medida validada de pobreza energética.</strong></div>
+  <div class="rodape"><span>Pergunta 5 e desafio adicional</span><span>8 / 10</span></div>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+  <h2>O que falta medir e o que priorizar</h2>
+  <div class="grid2">
+    <div class="card">
+      <strong>Dados necessários para medir diretamente (pergunta 7)</strong>
+      <ul>
+        <li>Gasto com energia em relação à renda (POF ou pesquisa local)</li>
+        <li>Consumo faturado, cortes e inadimplência por área (Coelba/ANEEL)</li>
+        <li>Adesão à Tarifa Social cruzada com o CadÚnico</li>
+        <li>DEC/FEC (qualidade do fornecimento) e ligações irregulares</li>
+        <li>Condições térmicas da moradia e combustível de cocção</li>
+      </ul>
+    </div>
+    <div class="card">
+      <strong>Intervenções priorizáveis (pergunta 8)</strong>
+      <ul>
+        <li>Busca ativa para a Tarifa Social nos setores de FCU</li>
+        <li>Regularização segura das instalações elétricas em FCU</li>
+        <li>Arborização, começando por B/TN (74% das faces sem árvores)</li>
+        <li>Iluminação de becos e calçadas nos setores críticos</li>
+        <li>Saneamento e coleta focados nos poucos setores críticos</li>
+      </ul>
+    </div>
+  </div>
+  <div class="rodape"><span>Perguntas 7 e 8 · docs/relatorio.md</span><span>9 / 10</span></div>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+  <h2>Conclusões e limitações</h2>
+  <ul>
+    <li>Os dois bairros são <strong>populares, negros, muito densos e majoritariamente em FCU</strong>, com renda mediana de 1 SM. Beiru/Tancredo Neves é o mais vulnerável.</li>
+    <li>Os serviços básicos estão quase universalizados nas médias, mas falham em setores específicos: <strong>a desigualdade é intrabairro</strong>.</li>
+    <li>Calçadas e arborização são os maiores déficits. A falta de arborização se liga ao risco térmico e energético.</li>
+    <li>O contexto da Bahia (consumo baixo e um terço na baixa renda) é compatível com restrição econômica ao uso de energia, mas confirmar isso exige dados da distribuidora.</li>
+  </ul>
+  <div class="card" style="margin-top:.6em"><strong>Limitações:</strong> as fontes são de anos diferentes (2022, 2010 e 2011–2025); a UDH não equivale a bairro; a EPE é estadual; o sigilo do IBGE gera ausências, sem imputação; proxies não medem pobreza energética.</div>
+  <p style="margin-top:auto">Obrigado! Agora, a demonstração ao vivo: <a href="https://observatorio-socioenergetico-salvad.vercel.app">observatorio-socioenergetico-salvad.vercel.app</a></p>
+  <div class="rodape"><span>Etapa 8</span><span>10 / 10</span></div>
+</section>
+
+</div>
+<div class="nav">← → ou clique para navegar · P para imprimir/PDF</div>
+<script>
+  const slides = [...document.querySelectorAll('.slide')]
+  let i = Math.max(0, Math.min(slides.length - 1, (parseInt(location.hash.slice(1), 10) || 1) - 1))
+  const mostrar = (n) => {
+    i = Math.max(0, Math.min(slides.length - 1, n))
+    slides.forEach((s, k) => s.classList.toggle('ativo', k === i))
+    history.replaceState(null, '', '#' + (i + 1))
+  }
+  mostrar(i)
+  addEventListener('hashchange', () => mostrar((parseInt(location.hash.slice(1), 10) || 1) - 1))
+  document.addEventListener('keydown', (e) => {
+    if (['ArrowRight', 'PageDown', ' '].includes(e.key)) mostrar(i + 1)
+    if (['ArrowLeft', 'PageUp'].includes(e.key)) mostrar(i - 1)
+    if (e.key === 'Home') mostrar(0)
+    if (e.key === 'End') mostrar(slides.length - 1)
+    if (e.key.toLowerCase() === 'p') window.print()
+  })
+  document.addEventListener('click', (e) => { if (!e.target.closest('a')) mostrar(i + (e.clientX > innerWidth / 3 ? 1 : -1)) })
+</script>
+</body>
+</html>
