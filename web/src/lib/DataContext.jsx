@@ -1,15 +1,16 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { getFontes, getIndicadores, getTerritorios } from './api'
-import { configurado } from './supabase'
+import { configurado, modoLocal } from './supabase'
 import { CODIGO_BEIRU, CODIGO_PERNAMBUES, CODIGO_SALVADOR } from './format'
 
 const Ctx = createContext(null)
+const ativo = configurado || modoLocal
 
 export function DataProvider({ children }) {
-  const [estado, setEstado] = useState({ carregando: configurado, erro: configurado ? null : 'config', dados: null })
+  const [estado, setEstado] = useState({ carregando: ativo, erro: ativo ? null : 'config', dados: null })
 
   useEffect(() => {
-    if (!configurado) return
+    if (!ativo) return
     Promise.all([getIndicadores(), getFontes(), getTerritorios()])
       .then(([indicadores, fontes, territorios]) => setEstado({ carregando: false, erro: null, dados: { indicadores, fontes, territorios } }))
       .catch((e) => setEstado({ carregando: false, erro: e.message || String(e), dados: null }))

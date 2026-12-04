@@ -93,7 +93,7 @@ export default function Mapa() {
       }
       const b = porBairro(CODIGO_BEIRU)
       const p = porBairro('2927408117')
-      return <>Dentro dos bairros há heterogeneidade que a média esconde. Em Beiru/Tancredo Neves, a mediana dos setores é {fmtUnidade(b?.med, ind)}
+      return <>Dentro dos bairros há heterogeneidade que a média esconde. Em Beiru/Tancredo Neves, a mediana dos setores é {fmtUnidade(b?.med, ind)}{' '}
         (de {fmtUnidade(b?.min, ind)} a {fmtUnidade(b?.max, ind)}). Em Pernambués, é {fmtUnidade(p?.med, ind)} (de {fmtUnidade(p?.min, ind)} a {fmtUnidade(p?.max, ind)}).
         Os setores em Favela/Comunidade Urbana (contorno tracejado) concentram os valores mais vulneráveis. Isso aponta onde priorizar ações, mas não identifica famílias.</>
     }

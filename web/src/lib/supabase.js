@@ -7,3 +7,6 @@ const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY
 
 export const configurado = Boolean(url && anonKey)
 export const supabase = configurado ? createClient(url, anonKey, { auth: { persistSession: false } }) : null
+
+// Pré-visualização em desenvolvimento sem Supabase: lê os JSON do ETL (ver vite.config.js).
+export const modoLocal = import.meta.env.DEV && !configurado
