@@ -132,7 +132,7 @@ export default function Metodologia() {
           {analises.map((a) => (
             <details key={a.id} className="analise">
               <summary>{a.pergunta ? `${a.pergunta}. ` : ''}{a.titulo}</summary>
-              <p>{a.descricao}</p>
+              <p style={{ whiteSpace: 'pre-line' }}>{a.descricao}</p>
             </details>
           ))}
         </section>
