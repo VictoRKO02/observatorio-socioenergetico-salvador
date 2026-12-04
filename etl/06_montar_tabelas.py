@@ -152,6 +152,10 @@ def main():
 
     # ------------------------------------------------------------------ gravação
     def salvar(nome, linhas):
+        # Mesmo conjunto de chaves em todas as linhas (exigência da carga em lote do PostgREST).
+        todas = list(dict.fromkeys(k for r in linhas for k in r))
+        padrao = {"foco": False}
+        linhas = [{k: r.get(k, padrao.get(k)) for k in todas} for r in linhas]
         (DB / f"{nome}.json").write_text(json.dumps(linhas, ensure_ascii=False, default=str), encoding="utf-8")
         cols = sorted({k for r in linhas for k in r if k != "geometria"}, key=lambda k: list(linhas[0]).index(k) if k in linhas[0] else 99)
         with open(DB / f"{nome}.csv", "w", newline="", encoding="utf-8") as f:
