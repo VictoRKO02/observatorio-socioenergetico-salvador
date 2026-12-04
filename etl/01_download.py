@@ -14,6 +14,7 @@ from datetime import date
 import requests
 
 from config import DOWNLOADS, PROCESSED, RAW, IPEA_DIR
+from ipea_api import URL_CONSULTA, baixar_ivs
 
 HEADERS = {"User-Agent": "observatorio-socioenergetico-etl/1.0"}
 
@@ -61,6 +62,23 @@ def main():
             "arquivo": rel, "url": url, "bytes": destino.stat().st_size,
             "sha256": sha256(destino), "data_acesso": date.fromtimestamp(destino.stat().st_mtime).isoformat(),
         })
+    # IPEA: sem link direto de arquivo; usa a API pública que a página "Consulta > Tabela" consome.
+    ivs_rel = "ipea/ivs_salvador_municipio_udh.csv"
+    ivs_dest = RAW / ivs_rel
+    if ivs_dest.exists() and not force:
+        print(f"[ok] já existe: {ivs_rel}")
+    else:
+        print(f"[..] consultando a API do IVS ({URL_CONSULTA})")
+        try:
+            print(f"     {baixar_ivs(ivs_dest)} linhas gravadas")
+        except Exception as e:  # noqa: BLE001
+            print(f"  falhou: {e}")
+    if ivs_dest.exists():
+        manifesto.append({
+            "arquivo": ivs_rel, "url": URL_CONSULTA, "bytes": ivs_dest.stat().st_size,
+            "sha256": sha256(ivs_dest), "data_acesso": date.fromtimestamp(ivs_dest.stat().st_mtime).isoformat(),
+        })
+
     with open(PROCESSED / "manifesto_downloads.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(manifesto[0].keys()))
         w.writeheader()
@@ -68,8 +86,8 @@ def main():
 
     IPEA_DIR.mkdir(parents=True, exist_ok=True)
     if not any(IPEA_DIR.glob("*.*")):
-        print("\n[aviso] Nenhum arquivo do IPEA em data/raw/ipea/. A plataforma IVS não oferece link direto;"
-              " exporte a tabela manualmente (instruções em docs/catalogo_indicadores.md, seção IPEA).")
+        print("\n[aviso] Nenhum arquivo do IPEA em data/raw/ipea/ (a API do IVS falhou). Exporte a tabela"
+              " manualmente em https://ivs.ipea.gov.br/#/consulta-tabela (instruções em docs/catalogo_indicadores.md).")
     if falhas:
         print("\n[ERRO] Falharam os downloads abaixo. Baixe manualmente e salve no caminho indicado:")
         for url, rel in falhas:

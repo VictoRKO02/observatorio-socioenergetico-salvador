@@ -2,7 +2,7 @@
 
 > Gerado automaticamente por `etl/06_montar_tabelas.py` a partir dos dados processados. A coluna **Disponibilidade verificada** conta os valores efetivamente carregados por escala geográfica.
 
-**42 indicadores com disponibilidade verificada** (de 46 catalogados). Classificação: derivado: 23, observado: 15, proxy: 8.
+**46 indicadores com disponibilidade verificada** (de 46 catalogados). Classificação: derivado: 23, observado: 15, proxy: 8.
 
 Legenda da classificação: **observado** = valor publicado diretamente pela fonte; **derivado** = cálculo com fórmula documentada sobre variáveis oficiais; **proxy** = aproximação de fenômeno não medido diretamente (com justificativa e limitações).
 
@@ -48,10 +48,10 @@ Legenda da classificação: **observado** = valor publicado diretamente pela fon
 | 36 | Consumo médio residencial (`epe_consumo_medio_residencial`) | energetica | derivado | EPE | 2011–2025 | kWh/mês por consumidor | estado, pais | estado: 15 valores; pais: 15 valores |
 | 37 | Consumo médio residencial baixa renda (`epe_consumo_medio_baixa_renda`) | energetica | derivado | EPE | 2011–2025 | kWh/mês por consumidor | estado, pais | estado: 15 valores; pais: 15 valores |
 | 38 | Consumidores residenciais com consumo até 100 kWh/mês (`epe_pct_res_ate_100kwh`) | energetica | proxy | EPE | 2011–2025 | % | estado, pais | estado: 15 valores; pais: 15 valores |
-| 39 | Índice de Vulnerabilidade Social (IVS) (`ivs`) | social | observado | IPEA | — | índice 0-1 | indisponível | NÃO (pendente) |
-| 40 | IVS Infraestrutura Urbana (`ivs_infraestrutura`) | urbana | observado | IPEA | — | índice 0-1 | indisponível | NÃO (pendente) |
-| 41 | IVS Capital Humano (`ivs_capital_humano`) | social | observado | IPEA | — | índice 0-1 | indisponível | NÃO (pendente) |
-| 42 | IVS Renda e Trabalho (`ivs_renda_trabalho`) | economica | observado | IPEA | — | índice 0-1 | indisponível | NÃO (pendente) |
+| 39 | Índice de Vulnerabilidade Social (IVS) (`ivs`) | social | observado | IPEA | 2000–2010 | índice 0-1 | municipio, udh | municipio: 2 valores; udh: 15 valores |
+| 40 | IVS Infraestrutura Urbana (`ivs_infraestrutura`) | urbana | observado | IPEA | 2000–2010 | índice 0-1 | municipio, udh | municipio: 2 valores; udh: 15 valores |
+| 41 | IVS Capital Humano (`ivs_capital_humano`) | social | observado | IPEA | 2000–2010 | índice 0-1 | municipio, udh | municipio: 2 valores; udh: 15 valores |
+| 42 | IVS Renda e Trabalho (`ivs_renda_trabalho`) | economica | observado | IPEA | 2000–2010 | índice 0-1 | municipio, udh | municipio: 2 valores; udh: 15 valores |
 | 43 | IEVS exploratório (NÃO oficial) (`ievs`) | socioenergetica | proxy | IBGE | 2022 | índice 0-1 | bairro, setor | bairro: 163 valores; setor: 169 valores |
 | 44 | IEVS - componente renda (`ievs_renda`) | socioenergetica | proxy | IBGE | 2022 | índice 0-1 | bairro, setor | bairro: 163 valores; setor: 169 valores |
 | 45 | IEVS - componente habitação (`ievs_habitacao`) | socioenergetica | proxy | IBGE | 2022 | índice 0-1 | bairro, setor | bairro: 163 valores; setor: 169 valores |
@@ -445,43 +445,43 @@ Legenda da classificação: **observado** = valor publicado diretamente pela fon
 
 ### Índice de Vulnerabilidade Social (IVS) (`ivs`)
 
-- **Dimensão:** social · **Classificação:** observado · **Unidade:** índice 0-1 · **Ano:** —
+- **Dimensão:** social · **Classificação:** observado · **Unidade:** índice 0-1 · **Ano:** 2000–2010
 - **Fonte:** IPEA, Atlas da Vulnerabilidade Social - IVS e subíndices (Censo 2000/2010)
-- **Arquivo(s):** exportação manual pendente
+- **Arquivo(s):** ivs_salvador_municipio_udh.csv
 - **URL:** https://ivs.ipea.gov.br/
 - **Fórmula / variável:** Média aritmética de IVS Infraestrutura, IVS Capital Humano e IVS Renda e Trabalho (IPEA)
 - **Limitações:** Base Censo 2000/2010 (defasada); escala UDH ≠ bairro (UDH pode reunir partes de bairros).
-- **Escala / disponibilidade:** NÃO (pendente)
+- **Escala / disponibilidade:** municipio: 2 valores; udh: 15 valores
 
 ### IVS Infraestrutura Urbana (`ivs_infraestrutura`)
 
-- **Dimensão:** urbana · **Classificação:** observado · **Unidade:** índice 0-1 · **Ano:** —
+- **Dimensão:** urbana · **Classificação:** observado · **Unidade:** índice 0-1 · **Ano:** 2000–2010
 - **Fonte:** IPEA, Atlas da Vulnerabilidade Social - IVS e subíndices (Censo 2000/2010)
-- **Arquivo(s):** exportação manual pendente
+- **Arquivo(s):** ivs_salvador_municipio_udh.csv
 - **URL:** https://ivs.ipea.gov.br/
 - **Fórmula / variável:** Subíndice publicado pelo IPEA
 - **Limitações:** Base 2000/2010; escala UDH.
-- **Escala / disponibilidade:** NÃO (pendente)
+- **Escala / disponibilidade:** municipio: 2 valores; udh: 15 valores
 
 ### IVS Capital Humano (`ivs_capital_humano`)
 
-- **Dimensão:** social · **Classificação:** observado · **Unidade:** índice 0-1 · **Ano:** —
+- **Dimensão:** social · **Classificação:** observado · **Unidade:** índice 0-1 · **Ano:** 2000–2010
 - **Fonte:** IPEA, Atlas da Vulnerabilidade Social - IVS e subíndices (Censo 2000/2010)
-- **Arquivo(s):** exportação manual pendente
+- **Arquivo(s):** ivs_salvador_municipio_udh.csv
 - **URL:** https://ivs.ipea.gov.br/
 - **Fórmula / variável:** Subíndice publicado pelo IPEA
 - **Limitações:** Base 2000/2010; escala UDH.
-- **Escala / disponibilidade:** NÃO (pendente)
+- **Escala / disponibilidade:** municipio: 2 valores; udh: 15 valores
 
 ### IVS Renda e Trabalho (`ivs_renda_trabalho`)
 
-- **Dimensão:** economica · **Classificação:** observado · **Unidade:** índice 0-1 · **Ano:** —
+- **Dimensão:** economica · **Classificação:** observado · **Unidade:** índice 0-1 · **Ano:** 2000–2010
 - **Fonte:** IPEA, Atlas da Vulnerabilidade Social - IVS e subíndices (Censo 2000/2010)
-- **Arquivo(s):** exportação manual pendente
+- **Arquivo(s):** ivs_salvador_municipio_udh.csv
 - **URL:** https://ivs.ipea.gov.br/
 - **Fórmula / variável:** Subíndice publicado pelo IPEA
 - **Limitações:** Base 2000/2010; escala UDH.
-- **Escala / disponibilidade:** NÃO (pendente)
+- **Escala / disponibilidade:** municipio: 2 valores; udh: 15 valores
 
 ### IEVS exploratório (NÃO oficial) (`ievs`)
 
@@ -537,7 +537,7 @@ Legenda da classificação: **observado** = valor publicado diretamente pela fon
 | IBGE_CENSO2022_RENDA | IBGE | Censo Demográfico 2022 - Rendimento do responsável (agregados por bairro, setor e município) | bairro / setor / município | https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Rendimento_do_Responsavel/ | 2026-12-01 |
 | IBGE_CENSO2022_ENTORNO | IBGE | Censo Demográfico 2022 - Características urbanísticas do entorno dos domicílios | bairro / setor / município | https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Caracteristicas_urbanisticas_do_entorno_dos_domicilios/ | 2026-12-01 |
 | IBGE_MALHA2022 | IBGE | Malha de setores censitários e de bairros 2022 com atributos (GeoPackage, BA) | setor / bairro | https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/malha_com_atributos/ | 2026-12-01 |
-| IPEA_IVS | IPEA | Atlas da Vulnerabilidade Social - IVS e subíndices (Censo 2000/2010) | UDH / município | https://ivs.ipea.gov.br/ | 2026-12-01 |
+| IPEA_IVS | IPEA | Atlas da Vulnerabilidade Social - IVS e subíndices (Censo 2000/2010) | UDH / município | https://ivs.ipea.gov.br/ | 2026-12-04 |
 | EPE_ANUARIO | EPE | Anuário Estatístico de Energia Elétrica - dados abertos (consumo e consumidores mensais por UF) | estado (UF) | https://www.epe.gov.br/pt/publicacoes-dados-abertos/dados-abertos/dados-do-anuario-estatistico-de-energia-eletrica | 2026-12-01 |
 
 ## Notas metodológicas do catálogo
@@ -565,9 +565,12 @@ Pernambués: `CD_BAIRRO = 2927408117`, 100 setores, população de 52.564. A som
   Também há séries PNAD por UF/RM, que não se aplicam a bairros.
 - **Escala adotada:** UDH (as que contêm Beiru/Tancredo Neves e Pernambués) e o município de Salvador, ambas do Censo 2010.
   Cada UDH entra no banco como território do tipo `udh`, nunca como `bairro`.
-- **Acesso:** a plataforma `https://ivs.ipea.gov.br/` é uma aplicação web sem link direto de arquivo. A exportação é manual:
-  *Consulta → Tabela → Índices: IVS, IVS Infraestrutura Urbana, IVS Capital Humano, IVS Renda e Trabalho → Territorialidade: UDH (filtrar Salvador) e Município (Salvador) → Anos: 2000 e 2010 → Exportar*.
-  O arquivo exportado é salvo em `data/raw/ipea/` e lido por `etl/04_ipea.py`.
+- **Acesso:** a plataforma `https://ivs.ipea.gov.br/` é uma aplicação web sem link direto de arquivo, mas a tela
+  *Consulta → Tabela* consome uma API JSON pública (`POST https://ivs.ipea.gov.br/api/api/getgrid`). O módulo `etl/ipea_api.py`
+  (chamado por `etl/01_download.py`) reproduz essa requisição: IVS + 3 subíndices, fonte Censo, anos 2000 e 2010, município de
+  Salvador e as 255 UDHs listadas por `GET /api/api/udhbymunicipio?ibge=2927408`. O resultado é salvo em
+  `data/raw/ipea/ivs_salvador_municipio_udh.csv` (registrado no manifesto com SHA-256) e lido por `etl/04_ipea.py`.
+  Alternativa manual equivalente: *Consulta → Tabela → Índices: IVS e subíndices → Territorialidades: Salvador e UDHs de Salvador → Anos: 2000 e 2010 → EXCEL*.
 
 ### 3. EPE: escala estadual
 

@@ -1,10 +1,10 @@
 # Relatório de qualidade dos dados
 
-Gerado automaticamente por `etl/07_relatorio_qualidade.py` em 2026-12-01.
+Gerado automaticamente por `etl/07_relatorio_qualidade.py` em 2026-12-04.
 
 ## 1. Arquivos baixados (rastreabilidade)
 
-27 arquivos oficiais registrados em `data/processed/manifesto_downloads.csv`, com URL, tamanho e SHA-256.
+28 arquivos oficiais registrados em `data/processed/manifesto_downloads.csv`, com URL, tamanho e SHA-256.
 
 | Arquivo | Bytes | SHA-256 (início) | Acesso |
 |---|---:|---|---|
@@ -35,6 +35,7 @@ Gerado automaticamente por `etl/07_relatorio_qualidade.py` em 2026-12-01.
 | `ibge/renda/dicionario_de_dados_renda_responsavel_20260508.xlsx` | 10,197 | `fea6e2b2439e…` | 2026-12-01 |
 | `ibge/entorno/dicionarios_de_dados_entorno.zip` | 27,093 | `eda4e2c9968e…` | 2026-12-01 |
 | `epe/epe_anuario_dados_abertos.xlsx` | 24,630,414 | `f75dbd2b5e24…` | 2026-12-01 |
+| `ipea/ivs_salvador_municipio_udh.csv` | 71,456 | `3df3a0d3f590…` | 2026-12-04 |
 
 ## 2. Validação de códigos e consistência territorial
 
@@ -102,7 +103,9 @@ Indicadores nulos por bairro (de 170 bairros de Salvador): `populacao`: 1, `domi
 
 ## 5. IPEA
 
-- **Pendente:** a exportação manual do IVS ainda não foi feita. O painel mostra o IVS como indisponível.
+- Arquivo(s): ivs_salvador_municipio_udh.csv; linhas lidas: 1912; linhas de interesse: 68.
+- Territórios: Arenoso / Beiru-Tancredo Neves / Engomadeira, Beiru-Tancredo Neves : Condominio Arvoredo 1, Beiru-Tancredo Neves : Condominio Arvoredo 2, Caminho das Árvores / Pernambués : Estação Rodoviária / Vivendas do Iguatemi, Pernambués / Resgate : Centro Social Urbano de Pernambués, Pernambués : 1ª Cipm, Pernambués : Baixa do Manu / Alto da Ventosa, Pernambués : Horto Bela Vista, Salvador.
+- Valores fora do intervalo [0,1]: 0.
 
 ## 6. IEVS (exploratório)
 
@@ -112,7 +115,7 @@ Indicadores nulos por bairro (de 170 bairros de Salvador): `populacao`: 1, `domi
 
 ## 7. Integridade do banco (pré-carga)
 
-- Territórios: 345 (setor: 172, bairro: 170, pais: 1, estado: 1, municipio: 1).
-- Indicadores: 46; observações: 10,721.
+- Territórios: 353 (setor: 172, bairro: 170, udh: 8, pais: 1, estado: 1, municipio: 1).
+- Indicadores: 46; observações: 10,789.
 - Chave única (território, indicador, fonte, ano) verificada; todas as FKs foram resolvidas antes da carga.
 - Valores nulos em `observacoes.valor`: 0 (nulos não são carregados).

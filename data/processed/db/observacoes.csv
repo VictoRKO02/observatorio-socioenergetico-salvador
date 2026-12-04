@@ -10720,3 +10720,71 @@ territorio_id,indicador_id,fonte_id,ano,valor,nota
 1171,44,4,2022,0.918854,IEVS exploratório NÃO oficial; relativo aos setores dos 2 bairros-foco
 1171,45,1,2022,0.435186,IEVS exploratório NÃO oficial; relativo aos setores dos 2 bairros-foco
 1171,46,5,2022,0.179894,IEVS exploratório NÃO oficial; relativo aos setores dos 2 bairros-foco
+5000,40,7,2000,0.453,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5000,41,7,2000,0.592,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5000,42,7,2000,0.534,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5000,39,7,2000,0.526,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5000,40,7,2010,0.438,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5000,41,7,2010,0.458,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5000,42,7,2010,0.42,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5000,39,7,2010,0.439,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5001,40,7,2000,0.313,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5001,41,7,2000,0.26,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5001,42,7,2000,0.265,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5001,39,7,2000,0.279,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5001,40,7,2010,0.327,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5001,41,7,2010,0.162,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5001,42,7,2010,0.203,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5001,39,7,2010,0.231,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5002,40,7,2000,0.384,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5002,41,7,2000,0.358,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5002,42,7,2000,0.338,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5002,39,7,2000,0.36,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5002,40,7,2010,0.374,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5002,41,7,2010,0.143,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5002,42,7,2010,0.185,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5002,39,7,2010,0.234,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5003,40,7,2000,0.128,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5003,41,7,2000,0.228,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5003,42,7,2000,0.222,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5003,39,7,2000,0.193,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5003,40,7,2010,0.134,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5003,41,7,2010,0.203,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5003,42,7,2010,0.113,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5003,39,7,2010,0.15,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5004,40,7,2010,0.281,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5004,41,7,2010,0.212,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5004,42,7,2010,0.263,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5004,39,7,2010,0.252,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5005,40,7,2000,0.412,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5005,41,7,2000,0.35,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5005,42,7,2000,0.338,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5005,39,7,2000,0.367,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5005,40,7,2010,0.405,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5005,41,7,2010,0.19,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5005,42,7,2010,0.178,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5005,39,7,2010,0.258,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5006,40,7,2000,0.392,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5006,41,7,2000,0.522,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5006,42,7,2000,0.47,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5006,39,7,2000,0.461,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5006,40,7,2010,0.356,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5006,41,7,2010,0.413,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5006,42,7,2010,0.334,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5006,39,7,2010,0.368,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5007,40,7,2000,0.409,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5007,41,7,2000,0.211,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5007,42,7,2000,0.225,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5007,39,7,2000,0.282,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5007,40,7,2010,0.4,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5007,41,7,2010,0.148,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5007,42,7,2010,0.133,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+5007,39,7,2010,0.227,Escala UDH (Censo 2000/2010); UDH não equivale a bairro
+3,40,7,2000,0.456,Escala municipal
+3,41,7,2000,0.439,Escala municipal
+3,42,7,2000,0.451,Escala municipal
+3,39,7,2000,0.449,Escala municipal
+3,40,7,2010,0.426,Escala municipal
+3,41,7,2010,0.3,Escala municipal
+3,42,7,2010,0.324,Escala municipal
+3,39,7,2010,0.35,Escala municipal

@@ -63,7 +63,7 @@ DOWNLOADS = [
     ("https://www.epe.gov.br/sites-pt/publicacoes-dados-abertos/dados-abertos/Documents/Dados%20brutos.xlsx", "epe/epe_anuario_dados_abertos.xlsx"),
 ]
 
-# IPEA - Atlas da Vulnerabilidade Social: exportação manual da plataforma (ver docs/catalogo_indicadores.md)
+# IPEA - Atlas da Vulnerabilidade Social: baixado da API pública da plataforma por etl/ipea_api.py
 IPEA_DIR = RAW / "ipea"
 
 # Identificação das fontes (tabela `fontes`)
