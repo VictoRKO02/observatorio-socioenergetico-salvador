@@ -1,0 +1,18 @@
+{
+  "linhas_total": 423751,
+  "periodo": [
+    "20110101",
+    "20251201"
+  ],
+  "ufs": 27,
+  "nulos_consumo": 14640,
+  "nulos_consumidores": 5882,
+  "consumo_negativo": 876,
+  "linhas_residencial_BA": 4338,
+  "nulos_consumo_residencial_BA": 96,
+  "nulos_consumidores_residencial_BA": 1,
+  "negativos_residencial_BA": 0,
+  "tratamento_nulos": "células vazias tratadas como ausentes (ignoradas na soma); não houve imputação",
+  "anos_incompletos_BA": [],
+  "anos_incompletos_BR": []
+}

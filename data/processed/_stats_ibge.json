@@ -1,0 +1,253 @@
+{
+  "leituras": [
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\Agregados_por_bairros_basico_BR_20260520.zip",
+      "linhas": 170,
+      "suprimidos_X": 0,
+      "vazios": 4,
+      "nivel": "bairro",
+      "tema": "basico"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\Agregados_por_bairros_caracteristicas_domicilio1_BR_20261021.zip",
+      "linhas": 170,
+      "suprimidos_X": 0,
+      "vazios": 10,
+      "nivel": "bairro",
+      "tema": "dom1"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\Agregados_por_bairros_caracteristicas_domicilio2_BR_20250417.zip",
+      "linhas": 170,
+      "suprimidos_X": 0,
+      "vazios": 14,
+      "nivel": "bairro",
+      "tema": "dom2"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\Agregados_por_bairros_demografia_BR.zip",
+      "linhas": 170,
+      "suprimidos_X": 0,
+      "vazios": 7,
+      "nivel": "bairro",
+      "tema": "demo"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\Agregados_por_bairros_alfabetizacao_BR.zip",
+      "linhas": 170,
+      "suprimidos_X": 0,
+      "vazios": 2,
+      "nivel": "bairro",
+      "tema": "alfa"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\Agregados_por_bairros_cor_ou_raca_BR.zip",
+      "linhas": 170,
+      "suprimidos_X": 0,
+      "vazios": 5,
+      "nivel": "bairro",
+      "tema": "cor"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\renda\\Agregados_por_bairros_renda_responsavel_BR_20260508_csv.zip",
+      "linhas": 169,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "bairro",
+      "tema": "renda"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\entorno\\bairros_entorno_domic%c3%adlios.zip",
+      "linhas": 170,
+      "suprimidos_X": 0,
+      "vazios": 7,
+      "nivel": "bairro",
+      "tema": "entorno"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\municipio\\Agregados_por_municipios_basico_BR_20260520.zip",
+      "linhas": 1,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "municipio",
+      "tema": "basico"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\municipio\\Agregados_por_municipios_caracteristicas_domicilio1_BR_20261021.zip",
+      "linhas": 1,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "municipio",
+      "tema": "dom1"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\municipio\\Agregados_por_municipios_caracteristicas_domicilio2_BR_20250417.zip",
+      "linhas": 1,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "municipio",
+      "tema": "dom2"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\municipio\\Agregados_por_municipios_demografia_BR.zip",
+      "linhas": 1,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "municipio",
+      "tema": "demo"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\municipio\\Agregados_por_municipios_alfabetizacao_BR.zip",
+      "linhas": 1,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "municipio",
+      "tema": "alfa"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\municipio\\Agregados_por_municipios_cor_ou_raca_BR.zip",
+      "linhas": 1,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "municipio",
+      "tema": "cor"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\renda\\Agregados_por_municipios_renda_responsavel_BR_20260508_csv.zip",
+      "linhas": 1,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "municipio",
+      "tema": "renda"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\entorno\\municipios_entorno_domic%c3%adlios.zip",
+      "linhas": 1,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "municipio",
+      "tema": "entorno"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\setores\\Agregados_por_setores_basico_BR_20260520.zip",
+      "linhas": 4542,
+      "suprimidos_X": 0,
+      "vazios": 0,
+      "nivel": "setor",
+      "tema": "basico"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\setores\\Agregados_por_setores_caracteristicas_domicilio2_BR_20250417.zip",
+      "linhas": 4504,
+      "suprimidos_X": 4600,
+      "vazios": 0,
+      "nivel": "setor",
+      "tema": "dom2"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\setores\\Agregados_por_setores_demografia_BR.zip",
+      "linhas": 4504,
+      "suprimidos_X": 432,
+      "vazios": 0,
+      "nivel": "setor",
+      "tema": "demo"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\renda\\Agregados_por_setores_renda_responsavel_BR_20260508_csv.zip",
+      "linhas": 4504,
+      "suprimidos_X": 84,
+      "vazios": 0,
+      "nivel": "setor",
+      "tema": "renda"
+    },
+    {
+      "arquivo": "C:\\Users\\victo\\Downloads\\trabalho\\data\\raw\\ibge\\entorno\\setores_entorno_domic%c3%adlios.zip",
+      "linhas": 4482,
+      "suprimidos_X": 105,
+      "vazios": 0,
+      "nivel": "setor",
+      "tema": "entorno"
+    }
+  ],
+  "consistencia_populacao": [
+    {
+      "bairro": "2927408018",
+      "pop_setores_malha": 38329,
+      "pop_agregado_bairro": 38329,
+      "ok": true
+    },
+    {
+      "bairro": "2927408117",
+      "pop_setores_malha": 52564,
+      "pop_agregado_bairro": 52564,
+      "ok": true
+    },
+    {
+      "bairro": "Σ bairros de Salvador",
+      "pop_setores_malha": 2418518,
+      "pop_agregado_bairro": 2417678,
+      "ok": true
+    }
+  ],
+  "setores_foco_malha": 172,
+  "setores_foco_sem_dados_agregados": [],
+  "bairros_salvador": 170,
+  "bairros_malha": 173,
+  "setores_salvador_malha": 4545,
+  "setores_foco_em_fcu": 136,
+  "ausentes_por_indicador_setor": {
+    "media_moradores": 0,
+    "area_km2": 0,
+    "densidade_demografica": 0,
+    "pct_0_14": 3,
+    "pct_60_mais": 1,
+    "pct_mulheres": 1,
+    "renda_media_responsavel": 1,
+    "renda_mediana_responsavel": 1,
+    "renda_mediana_sm": 1,
+    "pct_agua_rede": 1,
+    "pct_agua_canalizada": 1,
+    "pct_esgoto_adequado": 1,
+    "pct_lixo_coletado": 12,
+    "pct_sem_banheiro_exclusivo": 33,
+    "pct_iluminacao_publica": 3,
+    "pct_via_pavimentada": 3,
+    "pct_bueiro": 3,
+    "pct_calcada": 3,
+    "pct_ponto_onibus": 3,
+    "pct_sem_arborizacao": 3,
+    "razao_renda_media_salvador": 1
+  },
+  "ausentes_por_indicador_bairro": {
+    "populacao": 1,
+    "domicilios_total": 1,
+    "domicilios_ocupados": 1,
+    "media_moradores": 1,
+    "area_km2": 0,
+    "densidade_demografica": 1,
+    "pct_0_14": 1,
+    "pct_60_mais": 1,
+    "pct_mulheres": 1,
+    "renda_media_responsavel": 1,
+    "renda_mediana_responsavel": 1,
+    "renda_mediana_sm": 1,
+    "taxa_analfabetismo": 1,
+    "pct_preta_parda": 1,
+    "pct_agua_rede": 1,
+    "pct_agua_canalizada": 1,
+    "pct_esgoto_adequado": 1,
+    "pct_lixo_coletado": 1,
+    "pct_sem_banheiro_exclusivo": 1,
+    "pct_dom_5mais_moradores": 1,
+    "pct_habitacao_precaria": 1,
+    "pct_apartamento": 1,
+    "pct_iluminacao_publica": 1,
+    "pct_via_pavimentada": 1,
+    "pct_bueiro": 1,
+    "pct_calcada": 1,
+    "pct_ponto_onibus": 1,
+    "pct_sem_arborizacao": 1,
+    "pct_pop_fcu": 1,
+    "razao_renda_media_salvador": 1
+  }
+}
