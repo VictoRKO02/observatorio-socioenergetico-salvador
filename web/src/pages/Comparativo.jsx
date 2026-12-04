@@ -5,6 +5,7 @@ import { useDados } from '../lib/DataContext'
 import { BarraFiltros, Filtro, FiltroDimensao } from '../components/Filtros'
 import { ChartCard, Fonte } from '../components/Cartoes'
 import { Carregando } from '../components/Layout'
+import IvsUdh from '../components/IvsUdh'
 import { CLASSIFICACOES, CODIGO_BEIRU, CODIGO_PERNAMBUES, DIMENSOES, fmt, fmtUnidade } from '../lib/format'
 
 export default function Comparativo() {
@@ -143,6 +144,7 @@ export default function Comparativo() {
           <span><i className="tracejado" /> Salvador</span>
         </div>
       </ChartCard>
+      <IvsUdh />
       <p className="nota">Referência de território: {terrPorId[foco.salvador.id].nome} (município, IBGE {foco.salvador.codigo_ibge}).</p>
     </>
   )
