@@ -1,0 +1,12 @@
+# Deploy pela CLI: só a pasta web/ é necessária para o build (root directory = web)
+data/
+etl/
+docs/
+supabase/
+**/node_modules
+web/dist
+*.pdf
+PROMPT.md
+.env*
+**/.env*
+!web/.env.example
