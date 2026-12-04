@@ -1,8 +1,7 @@
 """Etapa 4 do ETL: IPEA - Atlas da Vulnerabilidade Social (IVS).
 
-A plataforma https://ivs.ipea.gov.br/ não publica link direto de download por UDH; a tabela é
-exportada manualmente (Consulta > Tabela > IVS e subíndices > UDHs de Salvador e município > anos)
-e salva em data/raw/ipea/ (CSV ou XLSX). Este script detecta as colunas por nome.
+A tabela é baixada da API pública da plataforma por etl/ipea_api.py (chamado em 01_download.py) e salva
+em data/raw/ipea/. Uma exportação manual (CSV ou XLSX) também é aceita: este script detecta as colunas por nome.
 
 Escala usada: UDH (Unidade de Desenvolvimento Humano, Censo 2010/2000) e município de Salvador.
 ATENÇÃO: UDH ≠ bairro. As UDHs que contêm "Beiru", "Tancredo" ou "Pernambu" no nome são mantidas
